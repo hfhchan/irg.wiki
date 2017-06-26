@@ -34,3 +34,27 @@ Easily Confusables, i.e. characters with similar shape, in accordance to the pri
     - confusable with 6CCD 泍
   - 泍 U+6CCD
     - confusable with 2DC09 𭰉
+
+- Group 5
+  - 𠙹 U+20679
+    - alternate form of 20679 甾 vessel
+    - confusable with 51F7 凷
+  - 凷 U+51F7
+    - alternate form of 584A 塊
+    - confusable with 20679 𠙹
+
+- Group 6
+  - 曶 U+66F6
+     - variant of 忽
+     - confusable with 3ADA 㫚
+  - 㫚 U+3ADA
+     - variant of 昒
+     - confusable with 66F6 曶
+============================================================
+# Cognate Variants:
+
+- Group 1
+  - 骪 U+9AAA
+    - archaic form of 9AAB 骫
+  - 𩨖 U+29A16
+    - corrupted form of 9AAB 骫
