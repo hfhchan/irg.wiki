@@ -50,7 +50,9 @@ Easily Confusables, i.e. characters with similar shape, in accordance to the pri
   - 㫚 U+3ADA
      - variant of 昒
      - confusable with 66F6 曶
-============================================================
+
+********************************************************
+
 # Cognate Variants:
 
 - Group 1
