@@ -51,6 +51,14 @@ Easily Confusables, i.e. characters with similar shape, in accordance to the pri
      - variant of 昒
      - confusable with 66F6 曶
 
+- Group 7
+  - 𦥑 U+26951
+    - semantic of 8207 與, 5B78 學, etc
+    - confusable with 81FC 臼
+  - 臼 U+81FC
+    - semantic of 8202 舂, 820A 舊, etc
+    - confusable with 26951 𦥑
+
 ********************************************************
 
 # Cognate Variants:
